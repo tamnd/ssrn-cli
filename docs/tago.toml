@@ -1,0 +1,10 @@
+title       = "ssrn"
+baseURL     = "https://ssrn-cli.tamnd.com/"
+description = "Search SSRN preprints and working papers"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/ssrn-cli"
